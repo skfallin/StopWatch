@@ -25,9 +25,6 @@
     <a href="https://github.com/skfallin/StopWatch/issues/new?template=bug_report.md">Report Bug</a>
     &middot;
     <a href="https://github.com/skfallin/StopWatch/issues/new?labels=enhancement">Request Feature</a>
-    <br />
-    <br />
-    <a href="README.it.md">Leggi in Italiano</a>
   </p>
 </div>
 
