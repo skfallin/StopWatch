@@ -57,6 +57,10 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+[![StopWatch firmware screens: clock faces, stopwatch, timer and focus mode][product-screenshot]](https://github.com/skfallin/StopWatch)
+
+<sub>Screens rendered on the host with <code>tools/render_clock_preview.py</code>.</sub>
+
 StopWatch is community firmware for the **M5Stack StopWatch C152** (ESP32-S3), paired with a native SwiftUI iPhone Companion app and optional Home Assistant / Spotify integrations. It is not an official M5Stack product.
 
 Current status: public beta candidate **firmware `0.18.0-beta.1`**, **Companion `0.9.0` (build 22)**, **BLE protocol `1`**. Preparing this repository for a beta does not imply that signed apps or downloadable release binaries have already been published.
@@ -258,6 +262,7 @@ Original project code is distributed under the MIT License. See [LICENSE](LICENS
 [issues-url]: https://github.com/skfallin/StopWatch/issues
 [license-shield]: https://img.shields.io/github/license/skfallin/StopWatch.svg?style=for-the-badge
 [license-url]: https://github.com/skfallin/StopWatch/blob/main/LICENSE
+[product-screenshot]: images/screenshot.png
 [ESP32-badge]: https://img.shields.io/badge/ESP32--S3-E7352C?style=for-the-badge&logo=espressif&logoColor=white
 [ESP32-url]: https://www.espressif.com/
 [Cpp-badge]: https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white
